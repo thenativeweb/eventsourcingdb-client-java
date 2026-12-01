@@ -4,6 +4,8 @@ The official Java client SDK for [EventSourcingDB](https://www.eventfoundation.i
 
 The complete documentation of this client SDK, including preconditions, EventQL, observing events, handling errors, Testcontainers, and upgrading, is available at **[https://www.eventfoundation.io/docs/eventsourcingdb/sdks/java](https://www.eventfoundation.io/docs/eventsourcingdb/sdks/java)**.
 
+**Stay informed:** To hear about updates and security vulnerabilities, subscribe to the [EventSourcingDB Newsletter](https://www.eventsourcingdb.io/newsletter).
+
 ## Getting Started
 
 The client SDK requires Java 21 or later. It is built against the Jackson version that the latest release of Spring Boot uses, and requires that version of Jackson or a later one. Add it to your build, e.g. with Gradle:
