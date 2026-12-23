@@ -1,6 +1,6 @@
 [versions]
 assertj = "3.27.7"
-errorprone = "2.53.0"
+errorprone = "2.54.0"
 errorprone-gradle-plugin = "5.1.1"
 jspecify = "1.0.1"
 jacoco = "0.8.16"
